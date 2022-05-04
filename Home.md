@@ -21,9 +21,6 @@ Welcome to the Qwery--Bakery-website wiki!
 ![sidC123_Goya--Fashion-Accessories-website_ Stylish front end of GOYA a fashion accessories website made with HTML5 and CSS3  - Google Chrome 5_4_2022 3_54_24 AM](https://user-images.githubusercontent.com/76949509/166694950-58d9e61a-2ee0-476c-84b6-962c3b808e06.png)
 
 
-![sidC123_Goya--Fashion-Accessories-website_ Stylish front end of GOYA a fashion accessories website made with HTML5 and CSS3  - Google Chrome 5_4_2022 3_54_32 AM](https://user-images.githubusercontent.com/76949509/166694969-75495fad-95ac-46aa-8a4b-66369373bd82.png)
-
-
 ![sidC123_Goya--Fashion-Accessories-website_ Stylish front end of GOYA a fashion accessories website made with HTML5 and CSS3  - Google Chrome 5_4_2022 3_54_42 AM](https://user-images.githubusercontent.com/76949509/166694984-ef9919c3-9ae4-4677-ace8-12b44cf7465d.png)
 
 
